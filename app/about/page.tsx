@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 };
 
 /**
- * Live novamedco.com/about/ has six visible sections in order:
+ * The about page has six visible sections in order:
  *   1.  About hero (h1 + intro paragraph)
  *   2.  Your Next Step After an Accident (text + CTA, paired image)
  *   3.  Our Mission (image + text)

@@ -3,8 +3,6 @@
  * (header, hero, why-choose CTA, footer) stays in sync.
  */
 export const site = {
-  name: "Auto Accident Help Center",
-  fullName: "Auto Accident Help Center",
   phoneDisplay: "+1 (734) 756-1060",
   phoneHref: "tel:+17347561060",
   /** Source uses a different tel: target for the mobile-only "Call Us" button. */
@@ -29,7 +27,7 @@ export const navLinks = [
   { label: "Contact", href: "/contact" },
 ] as const;
 
-/** Service detail pages — paths match live novamedco.com routing */
+/** Service detail pages */
 export const serviceLinks = [
   { label: "Car Accident Injuries", href: "/car-accident-injuries" },
   { label: "Whiplash After a Crash", href: "/whiplash-after-a-crash" },

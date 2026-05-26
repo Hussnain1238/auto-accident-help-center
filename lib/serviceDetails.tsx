@@ -1,15 +1,13 @@
 /**
- * Content for the 6 service-detail pages. Every paragraph, bullet, FAQ Q/A,
- * and testimonial is lifted verbatim from the corresponding live page at
- * novamedco.com/<slug>/.
+ * Content for the 6 service-detail pages: intro, badges, feature cards,
+ * "what to do" steps, symptoms, FAQ accordion, and testimonials.
  *
- * Per-page share URLs (used for the inline "Auto Accident Help Center" link in the intro
- * paragraph) come from the source HTML's `<a href="share.google/...">Auto Accident Help Center</a>`
- * markup. The shared layout component renders this via {@link BrandHighlight}.
+ * The inline brand name in the intro paragraph is rendered via
+ * {@link BrandHighlight}.
  *
  * The "We provide medical evaluation and treatment only. No legal advice."
- * disclaimer sits OUTSIDE the FAQ accordion on the source pages, so it lives
- * in its own `disclaimer` field rather than inside the accordion answer.
+ * disclaimer sits OUTSIDE the FAQ accordion, so it lives in its own
+ * `disclaimer` field rather than inside an accordion answer.
  */
 
 import { BrandHighlight, ServicesLink } from "@/components/IntroLink";

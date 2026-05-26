@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Car Accident Detroit | Injury Treatment Clinic | Auto Accident Help Center",
   description:
     "Injured in a car accident in Detroit? Auto Accident Help Center offers same-day care for injuries, whiplash & Michigan No-Fault PIP cases. Call +1 (734) 756-1060.",
-  metadataBase: new URL("https://novamedco.com"),
+  metadataBase: new URL("https://autoaccidenthelpcenter.com"),
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
