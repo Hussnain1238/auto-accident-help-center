@@ -3,6 +3,9 @@
  * (header, hero, why-choose CTA, footer) stays in sync.
  */
 export const site = {
+  name: "Auto Accident Help Center",
+  /** Public production origin — used for canonical URLs, sitemap, and JSON-LD. */
+  url: "https://autoaccidenthelpcenter.com",
   phoneDisplay: "+1 (734) 756-1060",
   phoneHref: "tel:+17347561060",
   /** Source uses a different tel: target for the mobile-only "Call Us" button. */

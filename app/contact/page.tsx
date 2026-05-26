@@ -5,7 +5,7 @@ import SubsidiariesSection from "@/components/SubsidiariesSection";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact | Auto Accident Help Center",
+  title: "Contact",
   description:
     "Contact Auto Accident Help Center in Southfield, MI. Call +1 (734) 756-1060 or send us a message.",
   alternates: { canonical: "/contact" },

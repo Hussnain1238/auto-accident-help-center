@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 const d = serviceDetails["michigan-no-fault-pip-medical-care"];
 
 export const metadata: Metadata = {
-  title: `${d.title} | Auto Accident Help Center`,
+  title: d.title,
   description: d.metaDescription,
   alternates: { canonical: `/${d.slug}` },
 };

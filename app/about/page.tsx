@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Auto Accident Help Center Injury Clinic",
+  title: { absolute: "About Auto Accident Help Center Injury Clinic" },
   description:
     "Auto Accident Help Center is an accident and injury medical clinic based in Southfield, Michigan. We focus on car accidents, work injuries, slip & falls, and personal injury cases.",
   alternates: { canonical: "/about" },
