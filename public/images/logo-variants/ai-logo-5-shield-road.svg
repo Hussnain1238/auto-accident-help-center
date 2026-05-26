@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160" width="420" height="160">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3d5a3d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e3020;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="roadInShield" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a6a4a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a4a2a;stop-opacity:1" />
+    </linearGradient>
+    <clipPath id="shieldClip">
+      <path d="M65,5 L118,20 L118,72 Q118,118 65,138 Q12,118 12,72 L12,20 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Shield body -->
+  <path d="M65,5 L118,20 L118,72 Q118,118 65,138 Q12,118 12,72 L12,20 Z" fill="url(#shieldGrad)" stroke="#c8d832" stroke-width="2.5"/>
+
+  <!-- White inner shield border -->
+  <path d="M65,14 L110,27 L110,72 Q110,108 65,126 Q20,108 20,72 L20,27 Z" fill="none" stroke="white" stroke-width="2"/>
+
+  <!-- Road inside shield -->
+  <g clip-path="url(#shieldClip)">
+    <!-- Sky/ground split -->
+    <rect x="12" y="72" width="106" height="66" fill="#3a5c3a"/>
+    <!-- Road perspective -->
+    <path d="M65,138 L45,85 L85,85 Z" fill="#2a3a2a"/>
+    <!-- Road dashes -->
+    <line x1="65" y1="130" x2="65" y2="118" stroke="white" stroke-width="2" stroke-dasharray="4,4"/>
+    <line x1="65" y1="112" x2="65" y2="100" stroke="white" stroke-width="2" stroke-dasharray="4,4"/>
+    <!-- Car on road -->
+    <rect x="55" y="90" width="20" height="9" rx="2" fill="#c8d832"/>
+    <path d="M58,90 L60,83 L70,83 L72,90 Z" fill="#c8d832"/>
+    <circle cx="59" cy="99" r="3" fill="#1a2e1a"/>
+    <circle cx="71" cy="99" r="3" fill="#1a2e1a"/>
+  </g>
+
+  <!-- Medical cross at top of shield -->
+  <rect x="58" y="18" width="14" height="34" rx="3" fill="#c8d832"/>
+  <rect x="47" y="28" width="36" height="14" rx="3" fill="#c8d832"/>
+
+  <!-- AUTO text -->
+  <text x="138" y="65" font-family="Arial Black, Montserrat, sans-serif" font-weight="900" font-size="52" fill="#c8d832" letter-spacing="-1">AUTO</text>
+
+  <!-- ACCIDENT text -->
+  <text x="138" y="110" font-family="Arial Black, Montserrat, sans-serif" font-weight="900" font-size="38" fill="#2d4a35" letter-spacing="1">ACCIDENT</text>
+
+  <!-- HELP CENTER -->
+  <text x="148" y="135" font-family="Arial, Montserrat, sans-serif" font-weight="400" font-size="13" fill="#2d4a35" letter-spacing="4">— HELP CENTER —</text>
+</svg>

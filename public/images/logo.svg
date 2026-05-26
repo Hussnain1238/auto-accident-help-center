@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 155" width="620" height="155">
+  <defs>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8d832;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a0b020;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Circle icon -->
+  <circle cx="68" cy="72" r="60" fill="none" stroke="#2d4a35" stroke-width="5"/>
+
+  <!-- Person head -->
+  <circle cx="68" cy="22" r="10" fill="#2d4a35"/>
+
+  <!-- Swoosh left (yellow-green) -->
+  <path d="M68,34 C68,34 28,50 30,84 C32,110 68,120 68,120 C68,120 48,96 58,76 C65,59 68,34 68,34 Z" fill="url(#leafGrad)"/>
+
+  <!-- Swoosh right (dark green) -->
+  <path d="M68,34 C68,34 108,50 106,84 C104,110 68,120 68,120 C68,120 88,96 78,76 C71,59 68,34 68,34 Z" fill="#2d4a35"/>
+
+  <!-- AUTO -->
+  <text x="150" y="58" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="48" fill="#c8d832" letter-spacing="-0.5">AUTO</text>
+
+  <!-- ACCIDENT -->
+  <text x="150" y="98" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="36" fill="#2d4a35" letter-spacing="1">ACCIDENT</text>
+
+  <!-- HELP CENTER -->
+  <text x="150" y="136" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#2d4a35" letter-spacing="2">HELP CENTER</text>
+</svg>

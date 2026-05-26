@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 160" width="500" height="160">
+  <defs>
+    <linearGradient id="carGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c8d832;stop-opacity:0.7" />
+      <stop offset="50%" style="stop-color:#c8d832;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c8d832;stop-opacity:0.7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Car silhouette — large, spanning full width like image 4 -->
+  <g transform="translate(10, 15)">
+    <!-- Car body outline — sleek sedan silhouette -->
+    <path d="
+      M20,80
+      L30,80 L38,58 L55,42 L120,32 L175,30 L220,32 L260,38 L278,50 L290,58 L300,65 L310,80
+      L300,80
+      Q298,95 285,95 Q272,95 270,80
+      L70,80
+      Q68,95 55,95 Q42,95 40,80
+      Z
+    " fill="url(#carGrad)" stroke="#a8b828" stroke-width="1.5"/>
+
+    <!-- Windshield -->
+    <path d="M80,78 L90,50 L145,42 L145,78 Z" fill="#2d4a35" opacity="0.4"/>
+    <!-- Rear window -->
+    <path d="M150,78 L150,40 L200,38 L215,50 L220,78 Z" fill="#2d4a35" opacity="0.4"/>
+
+    <!-- Wheels -->
+    <circle cx="55" cy="88" r="16" fill="#2d4a35"/>
+    <circle cx="55" cy="88" r="8" fill="#c8d832" opacity="0.4"/>
+    <circle cx="285" cy="88" r="16" fill="#2d4a35"/>
+    <circle cx="285" cy="88" r="8" fill="#c8d832" opacity="0.4"/>
+  </g>
+
+  <!-- AUTO overlaid on car -->
+  <text x="80" y="80" font-family="Arial Black, Montserrat, sans-serif" font-weight="900" font-size="44" fill="#2d4a35" letter-spacing="2" opacity="0.9">AUTO</text>
+
+  <!-- ACCIDENT below -->
+  <text x="55" y="128" font-family="Arial Black, Montserrat, sans-serif" font-weight="900" font-size="38" fill="#2d4a35" letter-spacing="1">ACCIDENT</text>
+
+  <!-- HELP CENTER -->
+  <text x="70" y="151" font-family="Arial, Montserrat, sans-serif" font-weight="400" font-size="13" fill="#2d4a35" letter-spacing="5">— HELP CENTER —</text>
+</svg>

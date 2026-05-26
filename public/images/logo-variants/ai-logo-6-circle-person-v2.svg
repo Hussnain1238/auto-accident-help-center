@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160" width="420" height="160">
+  <defs>
+    <linearGradient id="leafGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8d832;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a0b020;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer circle ring — dark green -->
+  <circle cx="72" cy="80" r="64" fill="none" stroke="#2d4a35" stroke-width="5"/>
+
+  <!-- Inner filled circle -->
+  <circle cx="72" cy="80" r="58" fill="#2d4a35" opacity="0.08"/>
+
+  <!-- Person head -->
+  <circle cx="72" cy="28" r="11" fill="#2d4a35"/>
+
+  <!-- Large swoosh leaf — yellow-green (left side of body) -->
+  <path d="M72,42 C72,42 28,58 30,96 C32,124 72,132 72,132 C72,132 50,106 60,84 C68,66 72,42 72,42 Z" fill="url(#leafGrad2)"/>
+
+  <!-- Dark swoosh (right side) -->
+  <path d="M72,42 C72,42 116,58 114,96 C112,124 72,132 72,132 C72,132 94,106 84,84 C76,66 72,42 72,42 Z" fill="#2d4a35"/>
+
+  <!-- AUTO text -->
+  <text x="152" y="68" font-family="Arial Black, Montserrat, sans-serif" font-weight="900" font-size="52" fill="#c8d832" letter-spacing="-1">AUTO</text>
+
+  <!-- ACCIDENT text -->
+  <text x="152" y="114" font-family="Arial Black, Montserrat, sans-serif" font-weight="900" font-size="38" fill="#2d4a35" letter-spacing="1">ACCIDENT</text>
+
+  <!-- HELP CENTER -->
+  <text x="162" y="139" font-family="Arial, Montserrat, sans-serif" font-weight="400" font-size="13" fill="#2d4a35" letter-spacing="4">— HELP CENTER —</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160" width="420" height="160">
+  <defs>
+    <linearGradient id="cadGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8d832;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8a9e20;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Caduceus staff -->
+  <rect x="62" y="15" width="6" height="125" rx="3" fill="url(#cadGrad)"/>
+
+  <!-- Wings at top -->
+  <!-- Left wing -->
+  <path d="M65,22 C65,22 20,10 15,28 C10,46 45,40 65,38" fill="none" stroke="#c8d832" stroke-width="4" stroke-linecap="round"/>
+  <path d="M65,22 C65,22 22,16 18,30 C14,44 48,42 65,40" fill="#c8d832" opacity="0.3"/>
+  <!-- Right wing -->
+  <path d="M65,22 C65,22 110,10 115,28 C120,46 85,40 65,38" fill="none" stroke="#c8d832" stroke-width="4" stroke-linecap="round"/>
+  <path d="M65,22 C65,22 108,16 112,30 C116,44 82,42 65,40" fill="#c8d832" opacity="0.3"/>
+
+  <!-- Left snake coil -->
+  <path d="M65,42 C65,42 42,50 40,62 C38,74 55,78 65,72 C75,66 80,58 78,70 C76,82 60,88 65,100 C70,112 85,108 82,120" fill="none" stroke="#8ab020" stroke-width="4" stroke-linecap="round"/>
+  <!-- Right snake coil -->
+  <path d="M65,42 C65,42 88,50 90,62 C92,74 75,78 65,72 C55,66 50,58 52,70 C54,82 70,88 65,100 C60,112 45,108 48,120" fill="none" stroke="#c8d832" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Snake heads at bottom -->
+  <ellipse cx="52" cy="130" rx="7" ry="5" fill="#8ab020" transform="rotate(-15, 52, 130)"/>
+  <ellipse cx="78" cy="130" rx="7" ry="5" fill="#c8d832" transform="rotate(15, 78, 130)"/>
+
+  <!-- AUTO text -->
+  <text x="138" y="68" font-family="Arial Black, Montserrat, sans-serif" font-weight="900" font-size="52" fill="#c8d832" letter-spacing="-1">AUTO</text>
+
+  <!-- ACCIDENT text -->
+  <text x="138" y="114" font-family="Arial Black, Montserrat, sans-serif" font-weight="900" font-size="38" fill="#2d4a35" letter-spacing="1">ACCIDENT</text>
+
+  <!-- HELP CENTER -->
+  <text x="148" y="139" font-family="Arial, Montserrat, sans-serif" font-weight="400" font-size="13" fill="#2d4a35" letter-spacing="4">— HELP CENTER —</text>
+</svg>
