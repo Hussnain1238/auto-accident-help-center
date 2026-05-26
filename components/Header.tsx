@@ -45,7 +45,7 @@ export default function Header() {
         isHome ? "" : "bg-white",
       ].join(" ")}
     >
-      <div className="container-x flex flex-col gap-2 py-[29px] lg:flex-row lg:items-center lg:justify-between">
+      <div className="container-x flex flex-col gap-2 py-[30px] lg:flex-row lg:items-center lg:justify-between">
         {/* Logo */}
         <Link
           href="/"
@@ -63,31 +63,33 @@ export default function Header() {
         </Link>
 
         {/* Right column: stacked top contact bar + main nav row */}
-        <div className="hidden flex-1 flex-col items-end gap-3 lg:flex">
+        <div className="hidden flex-1 flex-col items-end gap-5 lg:flex">
           {/* Top contact row */}
-          <div className={["flex items-center gap-6 text-[13px]", navTextClass].join(" ")}>
-            <a
-              href={site.phoneHref}
-              className={["flex items-center gap-2 transition-colors", navHoverClass].join(" ")}
-            >
-              <PhoneIcon className="h-[13px] w-[13px] fill-primary" />
-              <span>{site.phoneDisplay}</span>
-            </a>
-            <a
-              href={site.emailHref}
-              className={["flex items-center gap-2 transition-colors", navHoverClass].join(" ")}
-            >
-              <EnvelopeIcon className="h-[13px] w-[13px] fill-primary" />
-              <span>{site.email}</span>
-            </a>
-            <Link href={site.contactUrl} className="btn !py-2 !px-4 text-[13px]">
+          <div className={["flex items-center gap-x-[20px] text-[14px]", navTextClass].join(" ")}>
+            <div className="flex items-center gap-x-[15px]">
+              <a
+                href={site.phoneHref}
+                className={["flex items-center gap-2 transition-colors", navHoverClass].join(" ")}
+              >
+                <PhoneIcon className="h-[13px] w-[13px] fill-primary" />
+                <span>{site.phoneDisplay}</span>
+              </a>
+              <a
+                href={site.emailHref}
+                className={["flex items-center gap-2 transition-colors", navHoverClass].join(" ")}
+              >
+                <EnvelopeIcon className="h-[13px] w-[13px] fill-primary" />
+                <span>{site.email}</span>
+              </a>
+            </div>
+            <Link href={site.contactUrl} className="btn !py-4 !px-[22px] text-[15px]">
               Book Appointment
             </Link>
           </div>
 
           {/* Nav row */}
           <nav aria-label="Primary">
-            <ul className={["flex items-center gap-x-12 text-[15px] font-medium", navTextClass].join(" ")}>
+            <ul className={["flex items-center gap-x-[60px] text-[16px] font-medium", navTextClass].join(" ")}>
               {navLinks.map((l) => (
                 <li key={l.href}>
                   <Link href={l.href} className={["transition-colors", navHoverClass].join(" ")}>
@@ -95,42 +97,48 @@ export default function Header() {
                   </Link>
                 </li>
               ))}
-              <li
-                className="relative"
-                onMouseEnter={() => setServicesOpen(true)}
-                onMouseLeave={() => setServicesOpen(false)}
-              >
-                <button
-                  type="button"
-                  className={["flex items-center gap-1 transition-colors", navHoverClass].join(" ")}
-                  aria-expanded={servicesOpen}
-                  aria-haspopup="menu"
-                  onClick={() => setServicesOpen((s) => !s)}
-                >
-                  <span>Services</span>
-                  <ChevronDownIcon className="h-3 w-3 fill-current" />
-                </button>
-                {servicesOpen && (
-                  <ul
-                    role="menu"
-                    className="absolute right-0 top-full z-50 w-[320px] overflow-hidden rounded-card bg-primary text-text shadow-lg"
+              <li className="group relative">
+                <div className="flex items-center gap-1">
+                  <Link
+                    href="/services"
+                    className={["transition-colors", navHoverClass].join(" ")}
                   >
-                    {serviceLinks.map((s) => (
-                      <li key={s.href} role="none">
-                        <Link
-                          href={s.href}
-                          role="menuitem"
-                          className={[
-                            "block px-5 py-3 text-sm font-medium transition-colors hover:bg-[#2d2f36] hover:text-white",
-                            pathname === s.href ? "bg-[#2d2f36] text-white" : "",
-                          ].join(" ")}
-                        >
-                          {s.label}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                )}
+                    Services
+                  </Link>
+                  <button
+                    type="button"
+                    className={["transition-colors", navHoverClass].join(" ")}
+                    aria-haspopup="menu"
+                    aria-label="Toggle services menu"
+                    onClick={() => setServicesOpen((s) => !s)}
+                  >
+                    <ChevronDownIcon className="h-3 w-3 fill-current" />
+                  </button>
+                </div>
+                <ul
+                  role="menu"
+                  className={[
+                    "absolute right-0 top-full z-50 w-[320px] overflow-hidden rounded-card bg-primary text-text shadow-lg",
+                    "pointer-events-none opacity-0 transition-opacity",
+                    "group-hover:pointer-events-auto group-hover:opacity-100",
+                    servicesOpen ? "!pointer-events-auto !opacity-100" : "",
+                  ].join(" ")}
+                >
+                  {serviceLinks.map((s) => (
+                    <li key={s.href} role="none">
+                      <Link
+                        href={s.href}
+                        role="menuitem"
+                        className={[
+                          "block px-5 py-3 text-sm font-medium transition-colors hover:bg-[#2d2f36] hover:text-white",
+                          pathname === s.href ? "bg-[#2d2f36] text-white" : "",
+                        ].join(" ")}
+                      >
+                        {s.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </li>
             </ul>
           </nav>

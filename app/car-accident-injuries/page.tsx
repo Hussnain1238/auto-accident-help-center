@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 const d = serviceDetails["car-accident-injuries"];
 
 export const metadata: Metadata = {
-  title: `${d.title} | NovaMed`,
+  title: `${d.title} | Auto Accident Help Center`,
   description: d.metaDescription,
   alternates: { canonical: `/${d.slug}` },
 };

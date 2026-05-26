@@ -26,7 +26,7 @@ const treats: Treat[] = [
 ];
 
 /**
- * "Who NovaMed Treats" — 6 cards in a 3-col grid (desktop). Each card has a
+ * "Who Auto Accident Help Center Treats" — 6 cards in a 3-col grid (desktop). Each card has a
  * yellow circular icon badge (white glyph inside) at the left of the label
  * on desktop, OR centered above the label on mobile/tablet, where the
  * cards stack into a single column.
@@ -36,10 +36,10 @@ export default function WhoWeTreatSection() {
     <section className="bg-white py-12 md:py-16 lg:py-20">
       <div className="container-x">
         <h2 className="text-center font-bold text-text" style={{ fontSize: "clamp(24px, 3vw, 30px)" }}>
-          Who NovaMed Treats
+          Who Auto Accident Help Center Treats
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-center text-[15px] leading-relaxed text-text">
-          NovaMed only treats accident and injury cases. If you were hurt in an accident
+          Auto Accident Help Center only treats accident and injury cases. If you were hurt in an accident
           and don&rsquo;t know what to do next, we&rsquo;re here to help.
         </p>
 

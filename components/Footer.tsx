@@ -35,7 +35,7 @@ export default function Footer() {
 
   return (
     <footer className="bg-panelSoft text-text">
-      <div className="container-x py-12 md:py-16">
+      <div className="container-x pt-[70px] pb-[60px]">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Logo + socials */}
           <div className="flex flex-col items-start gap-5">

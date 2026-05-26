@@ -35,23 +35,21 @@ export default function Hero() {
           {/* Hero typography mirrors the live Elementor kit:
                 h1: 45px desktop / 35px mobile, weight 700
                 h2: 30px desktop / 20px mobile, weight 600 */}
-          <h1 className="text-center font-bold leading-tight text-white text-[35px] md:text-[45px]">
-            NovaMed Accident &amp; Injury Medical Clinic
+          <h1 className="text-center font-bold leading-none text-white text-[35px] md:text-[45px]">
+            Auto Accident Help Center
           </h1>
-          <h2 className="mt-2 text-center font-semibold leading-snug text-white text-[20px] md:text-[30px]">
+          <h2 className="text-center font-semibold leading-none text-white text-[20px] md:text-[30px]">
             Injured After an Accident? Get Same-Day Medical Care
           </h2>
-          <p className="mt-6 max-w-3xl text-center text-base leading-relaxed text-white sm:text-[17px]">
-            Specialized accident and personal injury treatment serving Southfield and Metro
-            Detroit.
+          <p className="mt-5 max-w-5xl text-center text-base leading-relaxed text-white sm:text-[17px]">
+            Specialized accident and personal injury treatment serving Southfield and Metro Detroit.
             <br />
-            We treat car accident injuries, work injuries, and Michigan No-Fault (PIP) cases,
-            not general healthcare.
+            We treat car accident injuries, work injuries, and Michigan No-Fault (PIP) cases, not general healthcare.
           </p>
-          <Link href={site.contactUrl} className="btn mt-8">
+          <Link href={site.contactUrl} className="btn mt-5 !py-4 !px-[22px]">
             Get Injury Evaluation
           </Link>
-          <p className="mt-6 text-center text-base text-white">
+          <p className="mt-5 text-center text-base text-white">
             Call:{" "}
             <a href={site.phoneHref} className="text-primary hover:underline">
               {site.phoneDisplay}

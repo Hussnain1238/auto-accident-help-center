@@ -10,7 +10,7 @@ const reasons = [
 ];
 
 /**
- * "Why Injury Patients Choose NovaMed". Left column: heading, plain
+ * "Why Injury Patients Choose Auto Accident Help Center". Left column: heading, plain
  * disc-bulleted list, sub-heading, primary CTA. Right column: YouTube
  * iframe at 16:9.
  */
@@ -20,7 +20,7 @@ export default function WhyChooseSection() {
       <div className="container-x grid grid-cols-1 gap-10 lg:grid-cols-2 lg:items-center">
         <div>
           <h2 className="font-bold text-text" style={{ fontSize: "clamp(22px, 2.8vw, 28px)" }}>
-            Why Injury Patients Choose NovaMed
+            Why Injury Patients Choose Auto Accident Help Center
           </h2>
           <ul className="mt-6 list-disc space-y-2 pl-6 text-[15px] text-text">
             {reasons.map((r) => (
@@ -44,7 +44,7 @@ export default function WhyChooseSection() {
           <div className="relative w-full" style={{ paddingBottom: "56.25%" }}>
             <iframe
               src="https://www.youtube-nocookie.com/embed/kgZstG2jqFw"
-              title="NovaMed introduction video"
+              title="Auto Accident Help Center introduction video"
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

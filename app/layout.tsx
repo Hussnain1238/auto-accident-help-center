@@ -2,18 +2,18 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Car Accident Detroit | Injury Treatment Clinic | NovaMed",
+  title: "Car Accident Detroit | Injury Treatment Clinic | Auto Accident Help Center",
   description:
-    "Injured in a car accident in Detroit? NovaMed offers same-day care for injuries, whiplash & Michigan No-Fault PIP cases. Call (313) 319-4284.",
+    "Injured in a car accident in Detroit? Auto Accident Help Center offers same-day care for injuries, whiplash & Michigan No-Fault PIP cases. Call +1 (734) 756-1060.",
   metadataBase: new URL("https://novamedco.com"),
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "NovaMed",
-    title: "Car Accident Detroit | Injury Treatment Clinic | NovaMed",
+    siteName: "Auto Accident Help Center",
+    title: "Car Accident Detroit | Injury Treatment Clinic | Auto Accident Help Center",
     description:
-      "Injured in a car accident in Detroit? NovaMed offers same-day care for injuries, whiplash & Michigan No-Fault PIP cases. Call (313) 319-4284.",
+      "Injured in a car accident in Detroit? Auto Accident Help Center offers same-day care for injuries, whiplash & Michigan No-Fault PIP cases. Call +1 (734) 756-1060.",
     url: "/",
     images: [{ url: "/images/logo.svg", width: 620, height: 155 }],
   },

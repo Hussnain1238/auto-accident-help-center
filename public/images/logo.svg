@@ -1,22 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 155" width="620" height="155">
   <defs>
-    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#c8d832;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#a0b020;stop-opacity:1" />
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3d5a3d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e3020;stop-opacity:1" />
     </linearGradient>
+    <clipPath id="shieldClip">
+      <path d="M70,8 L128,24 L128,80 Q128,128 70,148 Q12,128 12,80 L12,24 Z"/>
+    </clipPath>
   </defs>
 
-  <!-- Circle icon -->
-  <circle cx="68" cy="72" r="60" fill="none" stroke="#2d4a35" stroke-width="5"/>
+  <!-- Shield body -->
+  <path d="M70,8 L128,24 L128,80 Q128,128 70,148 Q12,128 12,80 L12,24 Z" fill="url(#shieldGrad)" stroke="#c8d832" stroke-width="2.5"/>
 
-  <!-- Person head -->
-  <circle cx="68" cy="22" r="10" fill="#2d4a35"/>
+  <!-- White inner shield border -->
+  <path d="M70,18 L120,32 L120,80 Q120,118 70,135 Q20,118 20,80 L20,32 Z" fill="none" stroke="white" stroke-width="2"/>
 
-  <!-- Swoosh left (yellow-green) -->
-  <path d="M68,34 C68,34 28,50 30,84 C32,110 68,120 68,120 C68,120 48,96 58,76 C65,59 68,34 68,34 Z" fill="url(#leafGrad)"/>
+  <!-- Road inside shield -->
+  <g clip-path="url(#shieldClip)">
+    <!-- Ground -->
+    <rect x="12" y="80" width="116" height="68" fill="#3a5c3a"/>
+    <!-- Road perspective -->
+    <path d="M70,148 L48,92 L92,92 Z" fill="#2a3a2a"/>
+    <!-- Road dashes -->
+    <line x1="70" y1="140" x2="70" y2="128" stroke="white" stroke-width="2" stroke-dasharray="4,4"/>
+    <line x1="70" y1="122" x2="70" y2="110" stroke="white" stroke-width="2" stroke-dasharray="4,4"/>
+    <!-- Car on road -->
+    <rect x="59" y="98" width="22" height="10" rx="2" fill="#c8d832"/>
+    <path d="M62,98 L64,90 L76,90 L78,98 Z" fill="#c8d832"/>
+    <circle cx="63" cy="108" r="3.5" fill="#1a2e1a"/>
+    <circle cx="77" cy="108" r="3.5" fill="#1a2e1a"/>
+  </g>
 
-  <!-- Swoosh right (dark green) -->
-  <path d="M68,34 C68,34 108,50 106,84 C104,110 68,120 68,120 C68,120 88,96 78,76 C71,59 68,34 68,34 Z" fill="#2d4a35"/>
+  <!-- Medical cross at top of shield -->
+  <rect x="63" y="22" width="14" height="34" rx="3" fill="#c8d832"/>
+  <rect x="52" y="32" width="36" height="14" rx="3" fill="#c8d832"/>
 
   <!-- AUTO -->
   <text x="150" y="58" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="48" fill="#c8d832" letter-spacing="-0.5">AUTO</text>

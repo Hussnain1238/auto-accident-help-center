@@ -215,7 +215,7 @@ export default function ServiceDetailLayout({ d }: { d: ServiceDetail }) {
                 </div>
                 <div className="aspect-[4/3] overflow-hidden rounded-card">
                   <iframe
-                    title="NovaMed clinic location"
+                    title="Auto Accident Help Center clinic location"
                     src="https://www.google.com/maps?q=27211+Lahser+Rd,+Southfield,+MI+48034&output=embed"
                     className="h-full w-full border-0"
                     loading="lazy"

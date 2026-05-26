@@ -1,32 +1,24 @@
+import Link from "next/link";
+
 /**
- * Small helper used inside service-detail intro paragraphs. The live site
- * wraps the word "NovaMed" in a Google share URL (e.g. share.google/XYZ).
- * Each detail page may use a different URL.
+ * Inline brand-name highlight used in service-detail intro paragraphs.
+ * Renders as plain bold text (no link).
  */
-export function NovaMedShareLink({
-  href,
-  children = "NovaMed",
+export function BrandHighlight({
+  href: _href,
+  children = "Auto Accident Help Center",
 }: {
-  href: string;
+  href?: string;
   children?: React.ReactNode;
 }) {
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="text-[#c44545] hover:underline"
-    >
-      {children}
-    </a>
-  );
+  return <span className="font-semibold">{children}</span>;
 }
 
 /** Inline link used in the disclaimer line below each FAQ accordion. */
 export function ServicesLink({ children = "medical evaluation and treatment" }: { children?: React.ReactNode }) {
   return (
-    <a href="/services" className="text-primary hover:underline">
+    <Link href="/services" className="text-primary hover:underline">
       {children}
-    </a>
+    </Link>
   );
 }

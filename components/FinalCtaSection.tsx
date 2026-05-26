@@ -30,7 +30,7 @@ export default function FinalCtaSection() {
             </p>
             <Link
               href={site.contactUrl}
-              className="btn btn-light mt-6 inline-flex"
+              className="btn btn-light mt-6 inline-flex hover:!bg-white hover:!text-text"
             >
               <span>Book an Appointment</span>
               <ArrowRightIcon className="h-4 w-4 fill-text" />

@@ -3,16 +3,16 @@
  * and testimonial is lifted verbatim from the corresponding live page at
  * novamedco.com/<slug>/.
  *
- * Per-page share URLs (used for the inline "NovaMed" link in the intro
- * paragraph) come from the source HTML's `<a href="share.google/...">NovaMed</a>`
- * markup. The shared layout component renders this via {@link NovaMedShareLink}.
+ * Per-page share URLs (used for the inline "Auto Accident Help Center" link in the intro
+ * paragraph) come from the source HTML's `<a href="share.google/...">Auto Accident Help Center</a>`
+ * markup. The shared layout component renders this via {@link BrandHighlight}.
  *
  * The "We provide medical evaluation and treatment only. No legal advice."
  * disclaimer sits OUTSIDE the FAQ accordion on the source pages, so it lives
  * in its own `disclaimer` field rather than inside the accordion answer.
  */
 
-import { NovaMedShareLink, ServicesLink } from "@/components/IntroLink";
+import { BrandHighlight, ServicesLink } from "@/components/IntroLink";
 
 export type Testimonial = {
   name: string;
@@ -26,7 +26,7 @@ export type ServiceDetail = {
   /** Intro paragraph below the page title; ReactNode so we can embed links. */
   intro: React.ReactNode;
   badges: string[];
-  /** "Why … Choose NovaMed" feature cards (always 3) */
+  /** "Why … Choose Auto Accident Help Center" feature cards (always 3) */
   features: Array<{ title: string; body: string }>;
   /** "Here's What to Do" bullet list */
   whatToDo: string[];
@@ -51,7 +51,7 @@ export type ServiceDetail = {
   symptomsHeading: string;
   /** Section heading: Here's What to Do */
   whatToDoHeading: string;
-  /** Section heading: Why Choose NovaMed */
+  /** Section heading: Why Choose Auto Accident Help Center */
   whyHeading: string;
   /** Optional heading above the accordion section */
   accordionHeading?: string;
@@ -70,13 +70,13 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     intro: (
       <>
         If you were injured in a car accident,{" "}
-        <NovaMedShareLink href="https://share.google/SUwGViIcR9rWeId9l" />
+        <BrandHighlight href="https://share.google/SUwGViIcR9rWeId9l" />
         {" "}provides same-day medical evaluations and treatment for accident-related injuries
         only. We are not a general healthcare clinic.
       </>
     ),
     metaDescription:
-      "Same-day medical care for car accident injuries in Southfield and Metro Detroit. NovaMed treats accident injuries only, not general healthcare.",
+      "Same-day medical care for car accident injuries in Southfield and Metro Detroit. Auto Accident Help Center treats accident injuries only, not general healthcare.",
     badges: [
       "Same-day accident injury evaluations",
       "Walk-ins welcome",
@@ -84,7 +84,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Attorney-referred cases welcome",
       "Serving Southfield & Metro Detroit",
     ],
-    whyHeading: "Why Accident Injury Patients Choose NovaMed",
+    whyHeading: "Why Accident Injury Patients Choose Auto Accident Help Center",
     features: [
       {
         title: "Accident-Only Focus",
@@ -107,7 +107,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Begin treatment early",
     ],
     whatToDoTrailing:
-      "NovaMed handles injury evaluations, treatment coordination, and documentation required for accident-related claims.",
+      "Auto Accident Help Center handles injury evaluations, treatment coordination, and documentation required for accident-related claims.",
     heroPhoto: "/images/service-pages/car-accident-hero.jpg",
     symptomsHeading: "Common Car Accident Injuries We Treat",
     symptomsIntro: "Car accident injuries vary based on impact and force.",
@@ -129,7 +129,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
               regardless of fault.
             </p>
             <p className="mt-3">
-              NovaMed specializes in accident injury treatment under PIP.
+              Auto Accident Help Center specializes in accident injury treatment under PIP.
             </p>
           </>
         ),
@@ -137,12 +137,12 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     ],
     disclaimer: DEFAULT_DISCLAIMER,
     testimonials: [
-      { name: "Kevin B.",  title: "Patient", text: `"My pain didn't show up right away. NovaMed saw me the same day and explained everything."` },
+      { name: "Kevin B.",  title: "Patient", text: `"My pain didn't show up right away. Auto Accident Help Center saw me the same day and explained everything."` },
       { name: "Amanda L.", title: "Patient", text: `"They documented my injuries correctly and helped me understand the process."` },
       { name: "Steven R.", title: "Patient", text: `"Straightforward and professional from day one."` },
     ],
     toc: [
-      { label: "Why Accident Injury Patients Choose NovaMed", href: "#why" },
+      { label: "Why Accident Injury Patients Choose Auto Accident Help Center", href: "#why" },
       { label: "Injured in a Car Accident? Here's What to Do", href: "#what-to-do" },
       { label: "Common Car Accident Injuries We Treat", href: "#symptoms" },
       { label: "Michigan No-Fault (PIP) Care for Car Accident Injuries", href: "#pip" },
@@ -157,12 +157,12 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     intro: (
       <>
         Same-day medical evaluations for whiplash and neck injuries after a car accident.{" "}
-        <NovaMedShareLink href="https://share.google/xBA0Ok41XBo9GG75e" /> is an accident and
+        <BrandHighlight href="https://share.google/xBA0Ok41XBo9GG75e" /> is an accident and
         injury clinic, not a general healthcare provider.
       </>
     ),
     metaDescription:
-      "Same-day evaluations for whiplash and neck injuries after a car accident. NovaMed serves Southfield and Metro Detroit.",
+      "Same-day evaluations for whiplash and neck injuries after a car accident. Auto Accident Help Center serves Southfield and Metro Detroit.",
     badges: [
       "Same-day whiplash evaluations",
       "No referral required",
@@ -170,7 +170,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Attorney-referred cases welcome",
       "Serving Southfield & Metro Detroit",
     ],
-    whyHeading: "Why Michigan Drivers Choose NovaMed",
+    whyHeading: "Why Michigan Drivers Choose Auto Accident Help Center",
     features: [
       {
         title: "Accident-Focused Care",
@@ -212,7 +212,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
               after a car accident regardless of fault.
             </p>
             <p className="mt-3">
-              NovaMed specializes in treating whiplash injuries under PIP and works directly
+              Auto Accident Help Center specializes in treating whiplash injuries under PIP and works directly
               with attorneys when needed.
             </p>
             <p className="mt-3">We accept:</p>
@@ -227,12 +227,12 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     ],
     disclaimer: DEFAULT_DISCLAIMER,
     testimonials: [
-      { name: "John D.",    title: "Patient", text: `"My neck pain showed up days later. NovaMed got me evaluated the same day and handled everything."` },
+      { name: "John D.",    title: "Patient", text: `"My neck pain showed up days later. Auto Accident Help Center got me evaluated the same day and handled everything."` },
       { name: "Lisa M.",    title: "Patient", text: `"They explained whiplash clearly and made sure my injury was documented correctly."` },
       { name: "Anthony R.", title: "Patient", text: `"Walked in after my accident and was seen right away. Simple and professional."` },
     ],
     toc: [
-      { label: "Why Michigan Drivers Choose NovaMed", href: "#why" },
+      { label: "Why Michigan Drivers Choose Auto Accident Help Center", href: "#why" },
       { label: "Whiplash After a Crash? Here's What to Do", href: "#what-to-do" },
       { label: "Whiplash Symptoms We Treat", href: "#symptoms" },
       { label: "Michigan No-Fault (PIP) Treatment for Whiplash", href: "#pip" },
@@ -247,12 +247,12 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     intro: (
       <>
         Back pain after a car accident or work injury can appear immediately or days later.{" "}
-        <NovaMedShareLink href="https://share.google/SUwGViIcR9rWeId9l" /> provides same-day
+        <BrandHighlight href="https://share.google/SUwGViIcR9rWeId9l" /> provides same-day
         medical evaluations for accident-related back injuries, but not general healthcare.
       </>
     ),
     metaDescription:
-      "Back pain after a car accident? NovaMed offers same-day evaluations and accident-focused care in Southfield and Metro Detroit.",
+      "Back pain after a car accident? Auto Accident Help Center offers same-day evaluations and accident-focused care in Southfield and Metro Detroit.",
     badges: [
       "Same-day back injury evaluations",
       "Walk-ins welcome",
@@ -260,7 +260,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Attorney-referred cases welcome",
       "Serving Southfield & Metro Detroit",
     ],
-    whyHeading: "Why Patients With Accident-Related Back Pain Choose NovaMed",
+    whyHeading: "Why Patients With Accident-Related Back Pain Choose Auto Accident Help Center",
     features: [
       {
         title: "Injury-Focused Care",
@@ -283,7 +283,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Begin treatment early",
     ],
     whatToDoTrailing:
-      "NovaMed handles back injury evaluations, treatment coordination, and medical documentation for accident-related claims.",
+      "Auto Accident Help Center handles back injury evaluations, treatment coordination, and medical documentation for accident-related claims.",
     heroPhoto: "/images/service-pages/back-pain-hero.jpg",
     symptomsHeading: "Common Back Pain Symptoms After an Accident",
     symptomsIntro: "Back pain can result from sudden impact, twisting, or force.",
@@ -305,7 +305,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
               regardless of fault.
             </p>
             <p className="mt-3">
-              NovaMed specializes in evaluating and treating back injuries under PIP.
+              Auto Accident Help Center specializes in evaluating and treating back injuries under PIP.
             </p>
           </>
         ),
@@ -313,12 +313,12 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     ],
     disclaimer: DEFAULT_DISCLAIMER,
     testimonials: [
-      { name: "Thomas G.", title: "Patient", text: `"My back pain started days later. NovaMed evaluated me quickly and explained everything."` },
+      { name: "Thomas G.", title: "Patient", text: `"My back pain started days later. Auto Accident Help Center evaluated me quickly and explained everything."` },
       { name: "Linda S.",  title: "Patient", text: `"They took my pain seriously and handled the documentation properly."` },
       { name: "Eric P.",   title: "Patient", text: `"Simple process and same-day care when I needed it most."` },
     ],
     toc: [
-      { label: "Why Patients With Accident-Related Back Pain Choose NovaMed", href: "#why" },
+      { label: "Why Patients With Accident-Related Back Pain Choose Auto Accident Help Center", href: "#why" },
       { label: "Back Pain After an Accident? Here's What to Do", href: "#what-to-do" },
       { label: "Common Back Pain Symptoms After an Accident", href: "#symptoms" },
       { label: "Michigan No-Fault (PIP) Care for Back Injuries", href: "#pip" },
@@ -333,13 +333,13 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     intro: (
       <>
         If you were injured in a car accident,{" "}
-        <NovaMedShareLink href="https://share.google/rzb1jObk2JUFY4Aa8" /> provides same-day
+        <BrandHighlight href="https://share.google/rzb1jObk2JUFY4Aa8" /> provides same-day
         medical evaluations and injury treatment. We are an accident and injury clinic, not
         a general healthcare provider.
       </>
     ),
     metaDescription:
-      "Step-by-step guidance and same-day evaluations after a car accident in Michigan. NovaMed handles the medical side so you're not left guessing.",
+      "Step-by-step guidance and same-day evaluations after a car accident in Michigan. Auto Accident Help Center handles the medical side so you're not left guessing.",
     badges: [
       "Same-day accident injury evaluations",
       "Walk-ins welcome",
@@ -347,7 +347,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Attorney-referred cases welcome",
       "Serving Southfield & Metro Detroit",
     ],
-    whyHeading: "Why Accident Victims Choose NovaMed",
+    whyHeading: "Why Accident Victims Choose Auto Accident Help Center",
     features: [
       {
         title: "Clear Next Steps",
@@ -370,7 +370,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Begin treatment early -- early care supports recovery and protects your case.",
     ],
     whatToDoTrailing:
-      "NovaMed handles the medical side of your accident injury, so you're not left guessing.",
+      "Auto Accident Help Center handles the medical side of your accident injury, so you're not left guessing.",
     heroPhoto: "/images/service-pages/what-to-do-hero.jpg",
     symptomsHeading: "Common Symptoms After a Car Accident",
     symptomsIntro: "Many accident injuries are not immediately obvious.",
@@ -392,7 +392,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
               treatment regardless of who caused the crash.
             </p>
             <p className="mt-3">
-              NovaMed specializes in accident-related injury care and PIP documentation.
+              Auto Accident Help Center specializes in accident-related injury care and PIP documentation.
             </p>
             <p className="mt-3">We accept:</p>
             <ul className="mt-2 list-disc space-y-1 pl-6">
@@ -406,12 +406,12 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     ],
     disclaimer: DEFAULT_DISCLAIMER,
     testimonials: [
-      { name: "Mark T.",  title: "Patient", text: `"I didn't know what to do after my crash. NovaMed explained everything and saw me the same day."` },
+      { name: "Mark T.",  title: "Patient", text: `"I didn't know what to do after my crash. Auto Accident Help Center explained everything and saw me the same day."` },
       { name: "Emily R.", title: "Patient", text: `"My pain started days later. They told me exactly what steps to take."` },
       { name: "Jason L.", title: "Patient", text: `"Simple process, clear communication, and no confusion."` },
     ],
     toc: [
-      { label: "Why Accident Victims Choose NovaMed", href: "#why" },
+      { label: "Why Accident Victims Choose Auto Accident Help Center", href: "#why" },
       { label: "Injured After a Car Accident? Here's What to Do", href: "#what-to-do" },
       { label: "Common Symptoms After a Car Accident", href: "#symptoms" },
       { label: "Michigan No-Fault (PIP) Medical Care", href: "#pip" },
@@ -426,13 +426,13 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     intro: (
       <>
         Injured in a car accident?{" "}
-        <NovaMedShareLink href="https://share.google/rzb1jObk2JUFY4Aa8" /> provides same-day
+        <BrandHighlight href="https://share.google/rzb1jObk2JUFY4Aa8" /> provides same-day
         medical evaluations and treatment for Michigan No-Fault (PIP) injury cases. We are
         an accident and injury clinic, not a general healthcare provider.
       </>
     ),
     metaDescription:
-      "Michigan No-Fault (PIP) medical care after a car accident. NovaMed serves Southfield and Metro Detroit with same-day evaluations.",
+      "Michigan No-Fault (PIP) medical care after a car accident. Auto Accident Help Center serves Southfield and Metro Detroit with same-day evaluations.",
     badges: [
       "Michigan No-Fault (PIP) accepted",
       "Same-day injury evaluations",
@@ -440,7 +440,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Walk-ins available",
       "Serving Southfield & Metro Detroit",
     ],
-    whyHeading: "Why Michigan Accident Victims Choose NovaMed",
+    whyHeading: "Why Michigan Accident Victims Choose Auto Accident Help Center",
     features: [
       {
         title: "PIP-Focused Care",
@@ -463,7 +463,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Begin treatment before symptoms worsen",
     ],
     whatToDoTrailing:
-      "NovaMed handles injury evaluations, treatment coordination, and medical documentation for PIP cases.",
+      "Auto Accident Help Center handles injury evaluations, treatment coordination, and medical documentation for PIP cases.",
     heroPhoto: "/images/service-pages/pip-hero.jpg",
     symptomsHeading: "Accident Injuries We Treat Under PIP",
     symptomsIntro:
@@ -483,7 +483,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
           "Personal Injury Protection (PIP) allows accident victims to receive medical care regardless of who caused the accident.",
       },
       {
-        question: "What NovaMed Helps With",
+        question: "What Auto Accident Help Center Helps With",
         answer: (
           <ul className="list-disc space-y-1 pl-6">
             <li>Medical evaluations</li>
@@ -496,12 +496,12 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     ],
     disclaimer: DEFAULT_DISCLAIMER,
     testimonials: [
-      { name: "Daniel S.", title: "Patient", text: `"I didn't know how PIP worked. NovaMed explained everything and handled my care quickly."` },
+      { name: "Daniel S.", title: "Patient", text: `"I didn't know how PIP worked. Auto Accident Help Center explained everything and handled my care quickly."` },
       { name: "Rachel K.", title: "Patient", text: `"They documented my injuries properly and coordinated everything."` },
       { name: "Brian M.",  title: "Patient", text: `"Same-day visit and clear communication throughout."` },
     ],
     toc: [
-      { label: "Why Michigan Accident Victims Choose NovaMed", href: "#why" },
+      { label: "Why Michigan Accident Victims Choose Auto Accident Help Center", href: "#why" },
       { label: "Injured in a Car Accident? Here's What to Do", href: "#what-to-do" },
       { label: "Accident Injuries We Treat Under PIP", href: "#symptoms" },
       { label: "How Michigan No-Fault (PIP) Medical Care Works", href: "#pip" },
@@ -517,7 +517,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       <>
         Same-day medical evaluations for work-related injuries in Southfield and Metro
         Detroit.{" "}
-        <NovaMedShareLink href="https://share.google/xBA0Ok41XBo9GG75e" /> treats workers&rsquo;
+        <BrandHighlight href="https://share.google/xBA0Ok41XBo9GG75e" /> treats workers&rsquo;
         compensation and{" "}
         <a href="#symptoms" className="text-[#c44545] hover:underline">injury cases</a>{" "}
         only, not general healthcare.
@@ -532,7 +532,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       "Serving Southfield & Metro Detroit (30-40 miles)",
       "Workers' compensation accepted",
     ],
-    whyHeading: "Why Michigan Workers Choose NovaMed",
+    whyHeading: "Why Michigan Workers Choose Auto Accident Help Center",
     features: [
       {
         title: "One Team, Clear Plan",
@@ -556,7 +556,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     ],
     whatToDoTrailing: (
       <>
-        At <NovaMedShareLink href="https://share.google/xBA0Ok41XBo9GG75e">NovaMed</NovaMedShareLink>, we handle the medical side of your work injury so you can focus on recovery.
+        At <BrandHighlight href="https://share.google/xBA0Ok41XBo9GG75e">Auto Accident Help Center</BrandHighlight>, we handle the medical side of your work injury so you can focus on recovery.
       </>
     ),
     heroPhoto: "/images/service-pages/work-injury-hero.jpg",
@@ -578,7 +578,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
           "Employees injured on the job who need medical evaluation and treatment under workers' compensation.",
       },
       {
-        question: "What NovaMed Helps With",
+        question: "What Auto Accident Help Center Helps With",
         answer: (
           <ul className="list-disc space-y-1 pl-6">
             <li>Injury evaluations</li>
@@ -593,10 +593,10 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     testimonials: [
       { name: "Sarah M.",   title: "Patient", text: `"I didn't know what to do after getting hurt at work. They handled everything from evaluation to next steps."` },
       { name: "Michael R.", title: "Patient", text: `"Same-day appointment, clear plan, and no confusion. Exactly what I needed after my injury."` },
-      { name: "John D.",    title: "Patient", text: `"NovaMed made the process simple. I was evaluated quickly and everything was documented properly for my work injury."` },
+      { name: "John D.",    title: "Patient", text: `"Auto Accident Help Center made the process simple. I was evaluated quickly and everything was documented properly for my work injury."` },
     ],
     toc: [
-      { label: "Why Michigan Workers Choose NovaMed", href: "#why" },
+      { label: "Why Michigan Workers Choose Auto Accident Help Center", href: "#why" },
       { label: "What To Do After a Work Injury", href: "#what-to-do" },
       { label: "Work-Related Injuries We Treat", href: "#symptoms" },
       { label: "Workers' Compensation Injury Treatment", href: "#pip" },

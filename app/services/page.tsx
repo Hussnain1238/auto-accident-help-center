@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Services at NovaMed",
+  title: "Services at Auto Accident Help Center",
   description:
     "Same-day medical evaluations and treatment coordination for accident and injury cases serving Southfield and Metro Detroit.",
   alternates: { canonical: "/services" },
@@ -21,7 +21,7 @@ export default function ServicesPage() {
       <section className="bg-white py-10 md:py-14">
         <div className="container-x text-center">
           <h1 className="font-bold text-text" style={{ fontSize: "clamp(28px, 3.5vw, 38px)" }}>
-            Services at NovaMed
+            Services at Auto Accident Help Center
           </h1>
           <div className="mx-auto mt-6 max-w-3xl space-y-4 text-[15px] leading-relaxed text-text">
             <p>
@@ -29,9 +29,9 @@ export default function ServicesPage() {
                 href="https://share.google/xBA0Ok41XBo9GG75e"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-primary hover:underline"
+                className="text-[#c36] hover:underline"
               >
-                NovaMed
+                Auto Accident Help Center
               </a>{" "}
               is an accident and injury medical clinic serving Southfield and Metro Detroit.
               We provide same-day medical evaluations and treatment coordination for car
@@ -47,7 +47,7 @@ export default function ServicesPage() {
             <Link href={site.contactUrl} className="btn">
               Schedule Online Now
             </Link>
-            <a href={site.phoneHref} className="btn btn-secondary inline-flex">
+            <a href={site.phoneHref} className="btn inline-flex !bg-[#2d2f36] hover:!bg-[#1e2025]">
               <PhoneIcon className="h-4 w-4 fill-white" />
               <span>Call: {site.phoneDisplay}</span>
             </a>
@@ -78,7 +78,7 @@ export default function ServicesPage() {
             </h2>
             <div className="mt-5 space-y-3 text-[15px] leading-relaxed text-text">
               <p>
-                After an accident, injuries are not always immediately obvious. NovaMed
+                After an accident, injuries are not always immediately obvious. Auto Accident Help Center
                 provides same-day injury evaluations to identify symptoms early and document
                 injuries properly.
               </p>
@@ -128,7 +128,7 @@ export default function ServicesPage() {
                 Proper documentation is critical after an accident, both for your recovery and
                 your injury claim.
               </p>
-              <p>NovaMed works with:</p>
+              <p>Auto Accident Help Center works with:</p>
               <ul className="list-disc space-y-2 pl-6">
                 <li>Michigan No-Fault (PIP) cases</li>
                 <li>Attorney-referred injury cases</li>

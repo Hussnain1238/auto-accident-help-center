@@ -1,16 +1,16 @@
 /**
- * Single source of truth for NovaMed contact + nav data so every component
- * (header, hero, why-choose CTA, footer) stays in sync with the source site.
+ * Single source of truth for contact + nav data so every component
+ * (header, hero, why-choose CTA, footer) stays in sync.
  */
 export const site = {
-  name: "NovaMed",
-  fullName: "NovaMed Accident & Injury Medical Clinic",
-  phoneDisplay: "(313) 319-4284",
-  phoneHref: "tel:3133194284",
+  name: "Auto Accident Help Center",
+  fullName: "Auto Accident Help Center",
+  phoneDisplay: "+1 (734) 756-1060",
+  phoneHref: "tel:+17347561060",
   /** Source uses a different tel: target for the mobile-only "Call Us" button. */
-  mobileCallHref: "tel:2484958917",
-  email: "info@novamedco.com",
-  emailHref: "mailto:info@novamedco.com",
+  mobileCallHref: "tel:+17347561060",
+  email: "jessie@brightwaycare.com",
+  emailHref: "mailto:jessie@brightwaycare.com",
   address: "27211 Lahser Rd # 200, Southfield, MI 48034",
   addressLong: "27211 Lahser Road, Suite 200, Southfield, MI 48031",
   directionsUrl: "https://share.google/TD03NMkqPRJF1XcRu",

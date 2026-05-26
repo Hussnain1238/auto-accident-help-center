@@ -8,18 +8,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // NovaMed brand tokens extracted from the source Elementor kit (elementor-kit-12)
+        // Auto Accident Help Center brand tokens extracted from the source Elementor kit (elementor-kit-12)
         primary: "#D1D03D",     // yellow-green – used for buttons, hero CTA, dropdown bg, step circles
         secondary: "#B7C25B",   // olive – used on button hover & link list text
         text: "#343434",        // body / heading text color
         ink: "#000000",
         canvas: "#FFFFFF",
-        panel: "#F1F1F1",       // "Who NovaMed Treats" card backgrounds
+        panel: "#F1F1F1",       // "Who Auto Accident Help Center Treats" card backgrounds
         panelSoft: "#FCFCFC",   // footer background
         border: "#EEEEEE",      // copyright top border
       },
       fontFamily: {
-        sans: ['"Montserrat"', "system-ui", "sans-serif"],
+        sans: ['"Montserrat"', "sans-serif"],
       },
       maxWidth: {
         container: "1140px", // Elementor default container content width

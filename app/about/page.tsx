@@ -7,9 +7,9 @@ import { site } from "@/lib/site";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About NovaMed Injury Clinic",
+  title: "About Auto Accident Help Center Injury Clinic",
   description:
-    "NovaMed is an accident and injury medical clinic based in Southfield, Michigan. We focus on car accidents, work injuries, slip & falls, and personal injury cases.",
+    "Auto Accident Help Center is an accident and injury medical clinic based in Southfield, Michigan. We focus on car accidents, work injuries, slip & falls, and personal injury cases.",
   alternates: { canonical: "/about" },
 };
 
@@ -30,14 +30,14 @@ export default function AboutPage() {
   return (
     <PageShell>
       {/* 1) Hero */}
-      <section className="bg-white py-10 md:py-14">
+      <section className="bg-white pt-10 pb-[50px] md:pt-14">
         <div className="container-x">
           <h1 className="font-bold text-text" style={{ fontSize: "clamp(28px, 3.5vw, 38px)" }}>
-            About NovaMed Injury Clinic
+            About Auto Accident Help Center Injury Clinic
           </h1>
           <div className="mt-6 max-w-3xl space-y-4 text-[15px] leading-relaxed text-text">
             <p>
-              NovaMed is an accident and injury medical clinic based in Southfield, Michigan.
+              Auto Accident Help Center is an accident and injury medical clinic based in Southfield, Michigan.
               We focus exclusively on evaluating and treating patients who have been injured
               in{" "}
               <Link href="/car-accident-injuries" className="text-primary hover:underline">
@@ -55,50 +55,54 @@ export default function AboutPage() {
       </section>
 
       {/* 2) Your Next Step */}
-      <section className="bg-white py-10 md:py-14">
-        <div className="container-x">
-          <h2 className="font-bold text-text" style={{ fontSize: "clamp(22px, 2.8vw, 28px)" }}>
-            Your Next Step After an Accident
-          </h2>
-          <div className="mt-5 max-w-3xl space-y-3 text-[15px] leading-relaxed text-text">
-            <p>
-              <a
-                href="https://share.google/xBA0Ok41XBo9GG75e"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-primary hover:underline"
-              >
-                NovaMed
-              </a>{" "}
-              was created to solve a common problem: after an accident, most people
-              don&rsquo;t know where to go for the <em>right</em> kind of medical care.
-            </p>
-            <p>We provide:</p>
-            <ul className="list-disc space-y-2 pl-6">
-              <li>Same-day injury evaluations</li>
-              <li>Accident-focused treatment planning</li>
-              <li>Proper documentation for injury claims</li>
-              <li>Coordination with attorneys and insurance systems when needed</li>
-            </ul>
-            <p>
-              Our clinic exists for one purpose:{" "}
-              <strong>to help accident victims move forward with confidence</strong>.
-            </p>
+      <section className="bg-white pb-[50px]">
+        <div className="container-x grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
+          <div>
+            <h2 className="font-bold text-text" style={{ fontSize: "clamp(22px, 2.8vw, 28px)" }}>
+              Your Next Step After an Accident
+            </h2>
+            <div className="mt-5 space-y-3 text-[15px] leading-relaxed text-text">
+              <p>
+                <a
+                  href="https://share.google/xBA0Ok41XBo9GG75e"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#c36] hover:underline"
+                >
+                  Auto Accident Help Center
+                </a>{" "}
+                was created to solve a common problem: after an accident, most people
+                don&rsquo;t know where to go for the <em>right</em> kind of medical care.
+              </p>
+              <p>We provide:</p>
+              <ul className="list-disc space-y-2 pl-6">
+                <li>Same-day injury evaluations</li>
+                <li>Accident-focused treatment planning</li>
+                <li>Proper documentation for injury claims</li>
+                <li>Coordination with attorneys and insurance systems when needed</li>
+              </ul>
+              <p>
+                Our clinic exists for one purpose:{" "}
+                <strong>to help accident victims move forward with confidence</strong>.
+              </p>
+            </div>
           </div>
-          <Link href={site.contactUrl} className="btn mt-6 inline-flex">
-            Schedule an Appointment
-            <ArrowRightIcon className="h-4 w-4 fill-white" />
-          </Link>
+          <div className="rounded-card border border-border bg-white p-8 shadow-cta">
+            <Link href={site.contactUrl} className="btn inline-flex w-full justify-center">
+              Schedule an Appointment
+              <ArrowRightIcon className="h-4 w-4 fill-white" />
+            </Link>
+          </div>
         </div>
       </section>
 
       {/* 3) Our Mission — image left, text right */}
-      <section className="bg-white py-10 md:py-14">
+      <section className="bg-white py-[50px]">
         <div className="container-x grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
           <div className="overflow-hidden rounded-card">
             <Image
               src="/images/about/about-mission.webp"
-              alt="NovaMed medical team"
+              alt="Auto Accident Help Center medical team"
               width={900}
               height={600}
               className="h-auto w-full object-cover"
@@ -118,7 +122,7 @@ export default function AboutPage() {
       </section>
 
       {/* 4) Focused Care — text left, image right */}
-      <section className="bg-white py-10 md:py-14">
+      <section className="bg-white py-[50px]">
         <div className="container-x grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
           <div className="order-2 lg:order-1">
             <h2 className="font-bold text-text" style={{ fontSize: "clamp(22px, 2.8vw, 28px)" }}>
@@ -142,7 +146,7 @@ export default function AboutPage() {
           <div className="order-1 overflow-hidden rounded-card lg:order-2">
             <Image
               src="/images/about/about-team.jpg"
-              alt="NovaMed clinicians caring for a patient"
+              alt="Auto Accident Help Center clinicians caring for a patient"
               width={900}
               height={600}
               className="h-auto w-full object-cover"
@@ -152,20 +156,20 @@ export default function AboutPage() {
       </section>
 
       {/* 5) Our Story */}
-      <section className="bg-white py-10 md:py-14">
+      <section className="bg-white py-[50px]">
         <div className="container-x">
           <h2 className="text-center font-bold text-text" style={{ fontSize: "clamp(22px, 2.8vw, 28px)" }}>
             Our Story
           </h2>
           <div className="mx-auto mt-6 max-w-4xl space-y-3 text-[15px] leading-relaxed text-text">
             <p>
-              NovaMed was built to serve a specific and often overlooked need:{" "}
+              Auto Accident Help Center was built to serve a specific and often overlooked need:{" "}
               <strong>accident injury care without confusion</strong>.
             </p>
             <p>
               Too many injured patients are sent to general clinics that don&rsquo;t understand
               injury documentation, Michigan No-Fault (PIP), or attorney-referred cases.
-              NovaMed was designed differently.
+              Auto Accident Help Center was designed differently.
             </p>
             <p>From day one, we committed to:</p>
             <ul className="list-disc space-y-2 pl-6">
@@ -175,7 +179,7 @@ export default function AboutPage() {
               <li>Coordination without delays</li>
             </ul>
             <p>
-              Today, NovaMed proudly serves Southfield and the greater Metro Detroit area as
+              Today, Auto Accident Help Center proudly serves Southfield and the greater Metro Detroit area as
               a trusted injury clinic for accident victims.
             </p>
           </div>
