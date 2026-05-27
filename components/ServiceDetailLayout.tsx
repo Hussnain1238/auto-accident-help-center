@@ -155,8 +155,8 @@ export default function ServiceDetailLayout({ d }: { d: ServiceDetail }) {
               <div className="mt-5 grid grid-cols-1 gap-x-12 gap-y-2 text-[14px] text-text sm:grid-cols-2">
                 {d.symptoms.map((s) => (
                   <div key={s} className="flex items-start gap-2">
-                    <span className="mt-1 inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-primary">
-                      <CheckmarkIcon className="h-2.5 w-2.5 fill-white" />
+                    <span className="mt-1 inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-white border border-primary">
+                      <CheckmarkIcon className="h-2.5 w-2.5 fill-primary" />
                     </span>
                     <span>{s}</span>
                   </div>
