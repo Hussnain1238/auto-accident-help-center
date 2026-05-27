@@ -124,3 +124,4 @@ All routes prerender as fully static (`○ Static` in `next build` output).
   render a success state on submit so the UX feels complete (no backend).
 - Internal navigation uses the Next.js `<Link>` component; `tel:`/`mailto:`
   protocol links and in-page `#anchor` links remain plain `<a>` tags.
+
