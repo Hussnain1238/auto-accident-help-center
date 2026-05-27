@@ -86,8 +86,8 @@ export default function ServiceDetailLayout({ d }: { d: ServiceDetail }) {
                   <ul className="mt-6 grid grid-cols-2 gap-x-6 gap-y-2 text-[14px] text-white">
                     {d.badges.map((b) => (
                       <li key={b} className="flex items-start gap-2">
-                        <span className="mt-1 inline-flex h-4 w-4 shrink-0 items-center justify-center rounded bg-white/30">
-                          <CheckmarkIcon className="h-2.5 w-2.5 fill-white" />
+                        <span className="mt-1 inline-flex h-4 w-4 shrink-0 items-center justify-center rounded bg-white">
+                          <CheckmarkIcon className="h-2.5 w-2.5 fill-primary" />
                         </span>
                         <span>{b}</span>
                       </li>
