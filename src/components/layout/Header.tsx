@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import {
   ChevronDownIcon,
   CloseIcon,
@@ -37,6 +37,11 @@ export default function Header() {
   const isHome = pathname === "/";
   const navTextClass = isHome ? "text-white" : "text-text";
   const navHoverClass = isHome ? "hover:text-primary" : "hover:text-primary";
+
+  const toggleMobile = useCallback(() => setMobileOpen((o) => !o), []);
+  const toggleServices = useCallback(() => setServicesOpen((s) => !s), []);
+  const toggleMobileServices = useCallback(() => setMobileServicesOpen((s) => !s), []);
+  const closeMobile = useCallback(() => setMobileOpen(false), []);
 
   return (
     <header
@@ -110,7 +115,7 @@ export default function Header() {
                     className={["transition-colors", navHoverClass].join(" ")}
                     aria-haspopup="menu"
                     aria-label="Toggle services menu"
-                    onClick={() => setServicesOpen((s) => !s)}
+                    onClick={toggleServices}
                   >
                     <ChevronDownIcon className="h-3 w-3 fill-current" />
                   </button>
@@ -151,7 +156,7 @@ export default function Header() {
             "absolute right-4 top-5 inline-flex h-10 w-10 items-center justify-center rounded lg:hidden",
             navTextClass,
           ].join(" ")}
-          onClick={() => setMobileOpen((o) => !o)}
+          onClick={toggleMobile}
           aria-expanded={mobileOpen}
           aria-controls="mobile-menu"
           aria-label="Toggle menu"
@@ -177,7 +182,7 @@ export default function Header() {
                   key={`active-${l.href}`}
                   href={l.href}
                   className="block bg-[#2d2f36] px-6 py-4 text-white"
-                  onClick={() => setMobileOpen(false)}
+                  onClick={closeMobile}
                 >
                   {l.label}
                 </Link>
@@ -192,7 +197,7 @@ export default function Header() {
                   key={l.href}
                   href={l.href}
                   className="block px-6 py-4 transition-colors hover:bg-secondary"
-                  onClick={() => setMobileOpen(false)}
+                  onClick={closeMobile}
                 >
                   {l.label}
                 </Link>
@@ -201,14 +206,14 @@ export default function Header() {
               <Link
                 href="/services"
                 className="flex-1 px-6 py-4 transition-colors hover:bg-secondary"
-                onClick={() => setMobileOpen(false)}
+                onClick={closeMobile}
               >
                 Services
               </Link>
               <button
                 type="button"
                 className="px-6 py-4 transition-colors hover:bg-secondary"
-                onClick={() => setMobileServicesOpen((s) => !s)}
+                onClick={toggleMobileServices}
                 aria-expanded={mobileServicesOpen}
                 aria-label="Toggle services menu"
               >
@@ -224,7 +229,7 @@ export default function Header() {
                     <Link
                       href={s.href}
                       className="block px-10 py-3 text-sm hover:bg-primary"
-                      onClick={() => setMobileOpen(false)}
+                      onClick={closeMobile}
                     >
                       {s.label}
                     </Link>

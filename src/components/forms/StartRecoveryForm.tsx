@@ -1,19 +1,22 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useState } from "react";
 
 export default function StartRecoveryForm() {
   const [sent, setSent] = useState(false);
+
+  const handleSubmit = useCallback((e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setSent(true);
+  }, []);
+
   return (
     <div className="rounded-card bg-white p-6 shadow-cta">
       <h3 className="text-[22px] font-bold text-text">Start Your Recovery</h3>
       <p className="mt-1 text-[13px] text-text/70">Free benefits check · No referral required</p>
       <form
         className="mt-4 space-y-3"
-        onSubmit={(e: React.FormEvent<HTMLFormElement>) => {
-          e.preventDefault();
-          setSent(true);
-        }}
+        onSubmit={handleSubmit}
       >
         <div className="grid grid-cols-2 gap-3">
           <input

@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 
 export default function AccordionItem({
   question,
@@ -14,11 +14,13 @@ export default function AccordionItem({
   const [open, setOpen] = useState(!!defaultOpen);
   const bodyRef = useRef<HTMLDivElement>(null);
 
+  const toggle = useCallback(() => setOpen((o) => !o), []);
+
   return (
     <div className="rounded-card border border-border bg-white shadow-cta overflow-hidden">
       <button
         type="button"
-        onClick={() => setOpen((o) => !o)}
+        onClick={toggle}
         className="w-full cursor-pointer px-5 py-4 text-left"
         aria-expanded={open}
       >

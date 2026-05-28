@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useRef } from "react";
+import { useCallback, useRef } from "react";
 import { ChevronLeftIcon, ChevronRightIcon } from "../ui/Icon";
 
 const partners = [
@@ -19,14 +19,14 @@ const partners = [
 export default function PartnersCarousel() {
   const scrollerRef = useRef<HTMLDivElement | null>(null);
 
-  const getStep = () => {
+  const getStep = useCallback(() => {
     const node = scrollerRef.current;
     if (!node) return 200;
     const card = node.querySelector<HTMLElement>("[data-card]");
     return card ? card.offsetWidth + 32 : 200;
-  };
+  }, []);
 
-  const scroll = (dir: "prev" | "next") => {
+  const scroll = useCallback((dir: "prev" | "next") => {
     const node = scrollerRef.current;
     if (!node) return;
     const step = getStep();
@@ -47,7 +47,10 @@ export default function PartnersCarousel() {
         node.scrollBy({ left: -step, behavior: "smooth" });
       }
     }
-  };
+  }, [getStep]);
+
+  const scrollPrev = useCallback(() => scroll("prev"), [scroll]);
+  const scrollNext = useCallback(() => scroll("next"), [scroll]);
 
   // Duplicate so the row still feels full on wide screens
   const displayed = [...partners, ...partners.slice(0, 2)];
@@ -62,7 +65,7 @@ export default function PartnersCarousel() {
         <div className="relative mt-10 flex items-center">
           <button
             type="button"
-            onClick={() => scroll("prev")}
+            onClick={scrollPrev}
             aria-label="Previous"
             className="z-10 shrink-0 text-text/40 transition-colors hover:text-text"
           >
@@ -92,7 +95,7 @@ export default function PartnersCarousel() {
 
           <button
             type="button"
-            onClick={() => scroll("next")}
+            onClick={scrollNext}
             aria-label="Next"
             className="z-10 shrink-0 text-text/40 transition-colors hover:text-text"
           >
