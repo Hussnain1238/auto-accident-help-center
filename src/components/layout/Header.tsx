@@ -197,17 +197,26 @@ export default function Header() {
                   {l.label}
                 </Link>
               ))}
-            <button
-              type="button"
-              className="flex w-full items-center justify-between px-6 py-4 text-left hover:bg-secondary"
-              onClick={() => setMobileServicesOpen((s) => !s)}
-              aria-expanded={mobileServicesOpen}
-            >
-              <span>Services</span>
-              <ChevronDownIcon
-                className={`h-3 w-3 fill-current transition-transform ${mobileServicesOpen ? "rotate-180" : ""}`}
-              />
-            </button>
+            <div className="flex w-full items-stretch">
+              <Link
+                href="/services"
+                className="flex-1 px-6 py-4 transition-colors hover:bg-secondary"
+                onClick={() => setMobileOpen(false)}
+              >
+                Services
+              </Link>
+              <button
+                type="button"
+                className="px-6 py-4 transition-colors hover:bg-secondary"
+                onClick={() => setMobileServicesOpen((s) => !s)}
+                aria-expanded={mobileServicesOpen}
+                aria-label="Toggle services menu"
+              >
+                <ChevronDownIcon
+                  className={`h-3 w-3 fill-current transition-transform ${mobileServicesOpen ? "rotate-180" : ""}`}
+                />
+              </button>
+            </div>
             {mobileServicesOpen && (
               <ul className="bg-secondary">
                 {serviceLinks.map((s) => (
