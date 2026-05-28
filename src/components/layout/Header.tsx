@@ -19,10 +19,10 @@ import { navLinks, serviceLinks, site } from "@/lib/site-config";
  * over a white body, so the nav text needs a dark colour.
  *
  * Layout (desktop):
- *  ┌────────────────────────────────────────────────────────────────────┐
- *  │  NOVAMED            ☎ (313) 319-4284   ✉ info@…   [Book Appointment]│
- *  │                              Home    About    Contact   Services ▾  │
- *  └────────────────────────────────────────────────────────────────────┘
+ *  ┌──────────────────────────────────────────────────────────────────────────┐
+ *  │  [Logo]      ☎ +1 (734) 756-1060   ✉ jessie@…   [Book Appointment]       │
+ *  │                          Home    About    Contact   Services ▾           │
+ *  └──────────────────────────────────────────────────────────────────────────┘
  *
  * Mobile: logo left, hamburger right. Drawer drops down with the primary
  * yellow-green background and lists nav links, services, contact info.

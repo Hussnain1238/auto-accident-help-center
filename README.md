@@ -114,8 +114,7 @@ auto-accident-help-center/
 │   │       └── StructuredData.tsx          # JSON-LD MedicalClinic schema
 │   │
 │   ├── lib/
-│   │   ├── site-config.ts                  # contact info, nav, service link tables
-│   │   └── seo.ts                          # placeholder for SEO helpers
+│   │   └── site-config.ts                  # contact info, nav, service link tables
 │   │
 │   └── data/
 │       └── service-details.tsx             # content for all 6 service-detail pages

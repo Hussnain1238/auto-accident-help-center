@@ -14,10 +14,7 @@ import { site } from "@/lib/site-config";
 export default function Hero() {
   return (
     <>
-      <section
-        className="relative isolate flex w-full flex-col items-center justify-center overflow-hidden text-center text-white"
-        style={{ minHeight: 683, paddingTop: 130 }}
-      >
+      <section className="relative isolate flex min-h-[683px] w-full flex-col items-center justify-center overflow-hidden pt-[130px] text-center text-white">
         <video
           autoPlay
           muted
