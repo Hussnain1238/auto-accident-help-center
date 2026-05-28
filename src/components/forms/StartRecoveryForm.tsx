@@ -10,7 +10,7 @@ export default function StartRecoveryForm() {
       <p className="mt-1 text-[13px] text-text/70">Free benefits check · No referral required</p>
       <form
         className="mt-4 space-y-3"
-        onSubmit={(e) => {
+        onSubmit={(e: React.FormEvent<HTMLFormElement>) => {
           e.preventDefault();
           setSent(true);
         }}
