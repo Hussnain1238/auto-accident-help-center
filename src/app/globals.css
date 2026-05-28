@@ -73,7 +73,7 @@ body {
 
   /* Section wrappers reproduce Elementor's `e-con-boxed` (max 1140px, centered) */
   .container-x {
-    @apply mx-auto w-full max-w-container;
+    @apply mx-auto w-full max-w-container px-3 lg:px-0;
   }
 
   /* Section heading style used by the source's H2s: centered, weight 600, dark text */
