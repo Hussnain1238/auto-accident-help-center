@@ -180,4 +180,3 @@ with `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, and `icon.svg`.
   protocol links and in-page `#anchor` links remain plain `<a>` tags.
 - The header "Services" link navigates to `/services`; hovering (desktop) or
   tapping the chevron (mobile) opens the dropdown of individual service pages.
-
