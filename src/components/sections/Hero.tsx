@@ -23,6 +23,7 @@ export default function Hero() {
           muted
           loop
           playsInline
+          preload="metadata"
           className="absolute inset-0 -z-20 h-full w-full object-cover"
           poster="/images/hero-poster.jpg"
           aria-hidden

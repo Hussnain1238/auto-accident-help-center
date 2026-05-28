@@ -89,7 +89,7 @@ export default function ServicesPage() {
           </div>
           <div className="overflow-hidden rounded-card">
             <Image
-              src="/images/service-pages/services-evaluations.png"
+              src="/images/service-pages/services-evaluations.webp"
               alt="Accident and injury medical evaluations"
               width={1024}
               height={683}
@@ -104,7 +104,7 @@ export default function ServicesPage() {
         <div className="container-x grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
           <div className="order-2 overflow-hidden rounded-card lg:order-1">
             <Image
-              src="/images/service-pages/services-documentation.png"
+              src="/images/service-pages/services-documentation.webp"
               alt="Injury documentation and case coordination"
               width={1024}
               height={683}
