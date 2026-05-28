@@ -3,13 +3,7 @@
 import Image from "next/image";
 import { useCallback, useRef } from "react";
 import { ChevronLeftIcon, ChevronRightIcon } from "../ui/Icon";
-
-const partners = [
-  { src: "/images/partners/corewell-health.png",                  alt: "Corewell Health" },
-  { src: "/images/partners/greg-grant-sportsplex.png",            alt: "Greg Grant Sportsplex" },
-  { src: "/images/partners/ascension-macomb-oakland-hospital.png", alt: "Ascension Macomb-Oakland Hospital" },
-  { src: "/images/partners/k-heart-vascular-institute.png",        alt: "K Heart & Vascular Institute" },
-];
+import { partners } from "@/data/partners";
 
 /**
  * "Our Subsidiaries & Affiliates" — horizontal logo strip with prev/next

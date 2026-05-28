@@ -1,13 +1,6 @@
 import { ArrowRightIcon } from "../ui/Icon";
 import { site } from "@/lib/site-config";
-
-const reasons = [
-  "Same-day appointments & walk-ins",
-  "Accident-focused medical care",
-  "Works directly with personal injury attorneys",
-  "Proper documentation for PIP & injury claims",
-  "Serving Southfield + Metro Detroit (30–40 miles)",
-];
+import { whyChooseReasons as reasons } from "@/data/why-choose";
 
 /**
  * "Why Injury Patients Choose Auto Accident Help Center". Left column: heading, plain
