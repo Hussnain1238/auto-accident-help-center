@@ -28,11 +28,24 @@ work injuries, and Michigan No-Fault (PIP) cases.
 | `/michigan-no-fault-pip-medical-care`  | Service detail — Michigan No-Fault (PIP)                                     |
 | `/work-injury-treatment`               | Service detail — work injuries                                              |
 
-Every service-detail route shares one templated layout
-(`components/ServiceDetailLayout.tsx`) driven by data in
-`lib/serviceDetails.tsx`. Each entry contains the page's title, intro, badge
-list, "Why Choose" features, "What to Do" checklist, "Symptoms / Injuries We
-Treat" list, FAQ accordion, three patient testimonials, and TOC sidebar entries.
+All six service-detail routes are served by a single dynamic route
+(`src/app/(services)/[slug]/page.tsx`) driven by data in
+`src/data/service-details.tsx`. Each entry contains the page's title, intro,
+badge list, "Why Choose" features, "What to Do" checklist, "Symptoms / Injuries
+We Treat" list, FAQ accordion, three patient testimonials, and TOC sidebar
+entries. The shared layout component is `ServiceDetailLayout` under
+`src/components/sections/`.
+
+## SEO
+
+- `app/sitemap.ts` — auto-generated `sitemap.xml` listing every route
+- `app/robots.ts` — `robots.txt` pointing crawlers to the sitemap
+- `app/manifest.ts` — PWA `manifest.webmanifest`
+- `app/icon.svg` — favicon (the shield icon extracted from the logo)
+- `components/ui/StructuredData.tsx` — JSON-LD `MedicalClinic` schema injected
+  site-wide via the root layout
+- Per-page `metadata` exports on every route (title template, description,
+  canonical URL)
 
 ## Design tokens
 
@@ -50,52 +63,92 @@ Treat" list, FAQ accordion, three patient testimonials, and TOC sidebar entries.
 
 ```
 auto-accident-help-center/
-├── app/
-│   ├── globals.css
-│   ├── layout.tsx
-│   ├── page.tsx                            # /
-│   ├── about/page.tsx                      # /about
-│   ├── contact/page.tsx                    # /contact
-│   ├── services/page.tsx                   # /services
-│   ├── car-accident-injuries/page.tsx
-│   ├── whiplash-after-a-crash/page.tsx
-│   ├── back-pain-after-an-accident/page.tsx
-│   ├── what-to-do-after-a-car-accident/page.tsx
-│   ├── michigan-no-fault-pip-medical-care/page.tsx
-│   └── work-injury-treatment/page.tsx
-├── components/
-│   ├── ContactForm.tsx              (client)
-│   ├── ContactInfoCard.tsx
-│   ├── FinalCtaSection.tsx
-│   ├── Footer.tsx
-│   ├── Header.tsx                   (client)
-│   ├── Hero.tsx
-│   ├── Icon.tsx                                  # Shared SVG icons
-│   ├── IntroLink.tsx                             # Brand-name highlight + services link
-│   ├── PageShell.tsx                             # Header + main + Footer wrapper
-│   ├── PartnersCarousel.tsx         (client)     # Looping subsidiaries strip
-│   ├── ServiceDetailLayout.tsx                   # Shared service-detail template
-│   ├── ServicesGridSection.tsx                   # Alternating service cards
-│   ├── StartRecoveryForm.tsx        (client)     # Form on each service-detail hero
-│   ├── StepsSection.tsx                          # "What to do" steps card
-│   ├── SubsidiariesSection.tsx                   # Wrapper around PartnersCarousel
-│   ├── WhoWeTreatSection.tsx                     # Icon-badge cards
-│   └── WhyChooseSection.tsx                      # Bullet list + video embed
-├── lib/
-│   ├── serviceDetails.tsx                        # Content for all six service-detail pages
-│   └── site.ts                                   # Contact info, nav, services link tables
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx                        # / (thin: imports HomePage)
+│   │   ├── not-found.tsx                   # branded 404 page
+│   │   ├── error.tsx                       # error boundary (client)
+│   │   ├── globals.css
+│   │   ├── icon.svg                        # favicon (shield from logo)
+│   │   ├── manifest.ts                     # PWA manifest
+│   │   ├── robots.ts                       # robots.txt
+│   │   ├── sitemap.ts                      # sitemap.xml
+│   │   │
+│   │   ├── _pages/                         # Page components (centralized)
+│   │   │   ├── HomePage.tsx
+│   │   │   ├── AboutPage.tsx
+│   │   │   ├── ContactPage.tsx
+│   │   │   └── ServicesPage.tsx
+│   │   │
+│   │   ├── about/page.tsx                  # /about       (thin)
+│   │   ├── contact/page.tsx                # /contact     (thin)
+│   │   ├── services/page.tsx               # /services    (thin)
+│   │   │
+│   │   └── (services)/                     # route group (no URL impact)
+│   │       └── [slug]/
+│   │           └── page.tsx                # dynamic route — all 6 service-detail pages
+│   │
+│   ├── components/
+│   │   ├── layout/                         # site chrome
+│   │   │   ├── Header.tsx                  (client)
+│   │   │   ├── Footer.tsx
+│   │   │   └── PageShell.tsx
+│   │   ├── sections/                       # marketing page sections
+│   │   │   ├── Hero.tsx
+│   │   │   ├── WhoWeTreatSection.tsx
+│   │   │   ├── StepsSection.tsx
+│   │   │   ├── ServicesGridSection.tsx
+│   │   │   ├── WhyChooseSection.tsx
+│   │   │   ├── FinalCtaSection.tsx
+│   │   │   ├── PartnersCarousel.tsx        (client)
+│   │   │   ├── SubsidiariesSection.tsx
+│   │   │   └── ServiceDetailLayout.tsx     # shared service-detail template
+│   │   ├── forms/                          # client form components
+│   │   │   ├── ContactForm.tsx             (client)
+│   │   │   └── StartRecoveryForm.tsx       (client)
+│   │   └── ui/                             # reusable primitives
+│   │       ├── Icon.tsx                    # shared SVG icons
+│   │       ├── IntroLink.tsx               # brand highlight + services link
+│   │       ├── ContactInfoCard.tsx
+│   │       └── StructuredData.tsx          # JSON-LD MedicalClinic schema
+│   │
+│   ├── lib/
+│   │   ├── site-config.ts                  # contact info, nav, service link tables
+│   │   └── seo.ts                          # placeholder for SEO helpers
+│   │
+│   └── data/
+│       └── service-details.tsx             # content for all 6 service-detail pages
+│
 ├── public/
 │   ├── images/
 │   │   ├── logo.svg
-│   │   ├── about/                                # about images
-│   │   ├── partners/                             # subsidiary / affiliate logos
-│   │   └── service-pages/                        # service-detail hero photos
+│   │   ├── hero-poster.jpg                 # first frame of hero video
+│   │   ├── about/                          # about-page images
+│   │   ├── partners/                       # subsidiary / affiliate logos
+│   │   └── service-pages/                  # service-detail hero photos + services images
 │   └── video/hero-bg.mp4
+│
 ├── next.config.mjs
 ├── tailwind.config.ts
 ├── postcss.config.mjs
 └── tsconfig.json
 ```
+
+### Structure conventions
+
+- **`src/`** wraps all source code — keeps config files at the repo root
+- **`@/*`** path alias points to `src/*` (see `tsconfig.json`)
+- **Thin route files** — every `page.tsx` under `app/` just exports `metadata`
+  and renders a page component from `app/_pages/` (or the dynamic `[slug]`
+  route)
+- **`_pages/`** uses the underscore-prefix convention so Next.js opts the
+  folder out of routing
+- **`(services)/`** is a route group — parentheses keep the segment from
+  appearing in URLs; used to organize service-detail pages without nesting
+- **`components/`** is grouped by role: `layout/`, `sections/`, `forms/`, `ui/`
+- **`lib/`** holds non-JSX utilities and config; **`data/`** holds content
+  data (`.tsx` because it embeds React nodes for inline links)
 
 ## Getting started
 
@@ -112,16 +165,19 @@ npm run build
 npm start
 ```
 
-All routes prerender as fully static (`○ Static` in `next build` output).
+The home, about, contact, services, and the 6 service-detail routes all
+prerender as static (`○ Static` / `●  SSG` in `next build` output), along
+with `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, and `icon.svg`.
 
 ## Behavioural notes
 
 - All CTA buttons ("Book Appointment", "Get Injury Evaluation",
   "Book an Appointment", "Schedule an Appointment") navigate to `/contact`.
 - Phone buttons use a `tel:` link; email uses `mailto:`. Contact details live
-  in `lib/site.ts` as a single source of truth.
+  in `src/lib/site-config.ts` as a single source of truth.
 - The Contact form and "Start Your Recovery" form are client-side stubs — they
   render a success state on submit so the UX feels complete (no backend).
 - Internal navigation uses the Next.js `<Link>` component; `tel:`/`mailto:`
   protocol links and in-page `#anchor` links remain plain `<a>` tags.
-
+- The header "Services" link navigates to `/services`; hovering (desktop) or
+  tapping the chevron (mobile) opens the dropdown of individual service pages.
