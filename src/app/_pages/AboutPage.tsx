@@ -5,23 +5,10 @@ import PageShell from "@/components/layout/PageShell";
 import SubsidiariesSection from "@/components/sections/SubsidiariesSection";
 import { site } from "@/lib/site-config";
 
-/**
- * The about page has six visible sections in order:
- *   1.  About hero (h1 + intro paragraph)
- *   2.  Your Next Step After an Accident (text + CTA, paired image)
- *   3.  Our Mission (image + text)
- *   4.  Focused Care. Clear Direction. Real Support. (text + image)
- *   5.  Our Story (full-width text + list)
- *   6.  Subsidiaries strip
- *
- * The "Meet Our Injury Care Providers" container in the source HTML carries
- * `elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile`,
- * so it never renders. We omit it entirely.
- */
+
 export default function AboutPage() {
   return (
     <PageShell>
-      {/* 1) Hero */}
       <section className="bg-white pt-10 pb-[50px] md:pt-14">
         <div className="container-x">
           <h1 className="font-bold text-text" style={{ fontSize: "clamp(28px, 3.5vw, 38px)" }}>
@@ -46,7 +33,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 2) Your Next Step */}
       <section className="bg-white pb-[50px]">
         <div className="container-x grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
           <div>
@@ -88,7 +74,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 3) Our Mission — image left, text right */}
       <section className="bg-white py-[50px]">
         <div className="container-x grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
           <div className="overflow-hidden rounded-card">
@@ -113,7 +98,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 4) Focused Care — text left, image right */}
       <section className="bg-white py-[50px]">
         <div className="container-x grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
           <div className="order-2 lg:order-1">
@@ -147,7 +131,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 5) Our Story */}
       <section className="bg-white py-[50px]">
         <div className="container-x">
           <h2 className="text-center font-bold text-text" style={{ fontSize: "clamp(22px, 2.8vw, 28px)" }}>
